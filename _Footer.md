@@ -1,0 +1,1 @@
+### Fann ekki alveg svar við spurningu 2 varðandi, "hvað gerist ef við tengjum digital skynjara við analog pinna?".
