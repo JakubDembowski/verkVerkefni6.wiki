@@ -26,4 +26,10 @@
 1. Duty cycle eða orkuferill er brotaþoli á einu tímabili þar sem merki eða kerfi er virkt. Duty cycle er almennt gefin upp sem prósenta eða hlutfall. Duty cycle tengist á burt tíma, ekki tíðni. Hver tíðni hefur mismunandi tíma, hærra þýðir styttri tímar, lægri þýðir lengri tími
 2. Tíðni er mæld með fjölda hljóðbylgjum á einni sekúndu, sem kallast Hertz.
 
+# Tenglar á vídeoin.
+1. https://www.youtube.com/watch?v=-RQDXxy9foU (Push Button)
+2. https://www.youtube.com/watch?v=KnvWq1UYi0A (Potentiometer)
+3. https://www.youtube.com/watch?v=mv1UaGYIiFM (Serial Monitor)
+4. https://www.youtube.com/watch?v=7Hi6qcCHDhI (Ultrasonic Range Meter)
+
 
