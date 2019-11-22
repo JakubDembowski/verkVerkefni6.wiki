@@ -8,7 +8,7 @@
 2. 
 
 # Using the Serial Monitor
-1. Þessi frumbreytan segir Arduino hversu hratt á að miðla, og ef að þú ert með til dæmis (9600) þá keyrir hann bita á sekúndu, eftir að ég breytti um gildið þá stoppar forritið að keyra.
+1. Þessi frumbreytan segir Arduino hversu hratt á að miðla, og ef að þú ert með til dæmis (9600) þá keyrir hún það marga bita á sekúndu, eftir að ég breytti um gildið þá stoppar forritið að keyra.
 
 # Photoresistor (Analog Input)
 1. (analogWrite) tekur tvö rök, PIN númer (9 í okkar tilviki), og gildi til að skrifa, sem ætti að vera á milli 0 og 255. 
